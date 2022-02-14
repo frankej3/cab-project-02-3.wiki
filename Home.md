@@ -1,4 +1,5 @@
 Creating and Revitalizing Energy!
+
 Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda, and Ali Yocum
 
 
