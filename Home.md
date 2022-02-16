@@ -16,3 +16,5 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 ### See the Proposal Slides
 [Slides](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/597455c68da5d3c3714ba874760dc1e7f16a9ed7/.doc/2a/ProposalSlides.pdf)
 
+### See Cost Accounting Q&A
+[Cost Q&A](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/597455c68da5d3c3714ba874760dc1e7f16a9ed7/.doc/2b/Accounting%202_16.pdf)
