@@ -10,8 +10,8 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 
 ## Project Proposal and Specifications
 
-### See the Initial Proposal Document
-[Initial Proposal](https://github.com/TCNJ-degoodj/cab-project-02-3/files/8085147/Proposal.pdf)
+### See the Final Proposal Document
+[Final Proposal](https://github.com/TCNJ-degoodj/cab-project-02-3/files/8085147/Proposal.pdf)
 
 
 ### See the Proposal Slides
