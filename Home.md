@@ -1,4 +1,4 @@
-# Creating and Revitalizing Energy!
+# Creating And Revitalizing Energy!
 
 Our Project: To determine the costs of energy demand on TCNJ in order to further explore new ways for improvement in both costs and sustainability. 
 
