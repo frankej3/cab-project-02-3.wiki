@@ -36,3 +36,6 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 
 ### Mid-Semester Presentation
 [Mid-Semester Presentation](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/aeb78ffc92d6280dac663a6d3dfd05a07e65a2f0/.doc/3/Mid%20Semester%20Presentation%20(1).pdf)
+
+### Mid-Semester Project Report
+[Mid-Semester Report](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/aeb78ffc92d6280dac663a6d3dfd05a07e65a2f0/.doc/3/Mid%20Semester%20Project%20Report.pdf)
