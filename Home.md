@@ -22,3 +22,15 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 
 ### See Cost Accounting Q&A
 [Cost Q&A](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/597455c68da5d3c3714ba874760dc1e7f16a9ed7/.doc/2b/Accounting%202_16.pdf)
+
+## Elaboration of Database Model
+
+###Enhanced Entity-Relationship Model
+[EER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/350b10b80a070cd86f82297c16f7daf7f48dc7cd/.doc/3/EER%20Diagram.pdf)
+
+###Relational Schema
+[Relational Mapping](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/350b10b80a070cd86f82297c16f7daf7f48dc7cd/.doc/3/Relational%20Schema%20Diagram.pdf)
+
+###Database Estimations
+[Estimations](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/350b10b80a070cd86f82297c16f7daf7f48dc7cd/.doc/3/Estimations.pdf)
+
