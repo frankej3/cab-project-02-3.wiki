@@ -34,3 +34,5 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 ### Database Estimations
 [Estimations](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/350b10b80a070cd86f82297c16f7daf7f48dc7cd/.doc/3/Estimations.pdf)
 
+### Mid-Semester Presentation
+[Mid-Semester Presentation](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/aeb78ffc92d6280dac663a6d3dfd05a07e65a2f0/.doc/3/Mid%20Semester%20Presentation%20(1).pdf)
