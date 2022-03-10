@@ -25,12 +25,12 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 
 ## Elaboration of Database Model
 
-###Enhanced Entity-Relationship Model
+### Enhanced Entity-Relationship Model
 [EER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/350b10b80a070cd86f82297c16f7daf7f48dc7cd/.doc/3/EER%20Diagram.pdf)
 
-###Relational Schema
+### Relational Schema
 [Relational Mapping](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/350b10b80a070cd86f82297c16f7daf7f48dc7cd/.doc/3/Relational%20Schema%20Diagram.pdf)
 
-###Database Estimations
+### Database Estimations
 [Estimations](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/350b10b80a070cd86f82297c16f7daf7f48dc7cd/.doc/3/Estimations.pdf)
 
