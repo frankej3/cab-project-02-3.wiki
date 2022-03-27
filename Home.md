@@ -40,5 +40,5 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 ### Mid-Semester Project Report
 [Mid-Semester Report](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/cbf8822f8b3dd76646153c4a933d8242bad918dc/.doc/3/Mid%20Semester%20Project%20Report.pdf)
 
-##Elaboration: Database Design
-[Database Design]()
+## Elaboration: Database Design
+[Database Design](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/33a9ef3bb5636d26aee57f75447d7b95335038a2/.doc/Stage%20IV%20%E2%80%93%20Elaboration%20Database%20Design.pdf)
