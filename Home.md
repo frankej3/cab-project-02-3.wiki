@@ -23,7 +23,7 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 ### See Cost Accounting Q&A
 [Cost Q&A](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/597455c68da5d3c3714ba874760dc1e7f16a9ed7/.doc/2b/Accounting%202_16.pdf)
 
-## Elaboration of Database Model
+## Elaboration: Database Model
 
 ### Enhanced Entity-Relationship Model
 [EER Diagram](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/350b10b80a070cd86f82297c16f7daf7f48dc7cd/.doc/3/EER%20Diagram.pdf)
@@ -39,3 +39,6 @@ Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda
 
 ### Mid-Semester Project Report
 [Mid-Semester Report](https://github.com/TCNJ-degoodj/cab-project-02-3/blob/cbf8822f8b3dd76646153c4a933d8242bad918dc/.doc/3/Mid%20Semester%20Project%20Report.pdf)
+
+##Elaboration: Database Design
+[Database Design]()
