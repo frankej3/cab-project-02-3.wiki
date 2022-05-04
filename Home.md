@@ -3,7 +3,7 @@
 Our Project: To determine the costs of energy demand on TCNJ in order to further explore new ways for improvement in both costs and sustainability. 
 
 ## Contributors
-Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, Alex Sereda, and Ali Yocum
+Jaclyn Carifi, Julia Frankenbush, Gloria Kim, Andie Le, Shane Matyi, and Ali Yocum
 
 
 # Documents
